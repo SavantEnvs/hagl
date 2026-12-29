@@ -1,0 +1,9 @@
+project: savantenvs/hagl
+target: fuzz_blit
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_blit/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_blit
+    libfuzzer: true
+    timeout: 5

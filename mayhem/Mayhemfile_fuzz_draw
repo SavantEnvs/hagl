@@ -1,0 +1,9 @@
+project: savantenvs/hagl
+target: fuzz_draw
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_draw/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_draw
+    libfuzzer: true
+    timeout: 5
